@@ -36,6 +36,10 @@ const Sonido = (() => {
       si: est => est.estancia === 'terraza',
       sonido: 'audio/huevo.mp3', volumen: 0.9 },
 
+      { cuando: /^(tocar)\b.*guitarra/,
+      si: est => est.estancia === 'habitacion',
+      sonido: 'audio/guitarra.mp3', volumen: 0.9 },
+
     { cuando: /^(comer|comerse|tomar|tomarse|tragar|tragarse|ingerir)\b.*(pastilla|pildora)/,
       si: est => est.inventario.includes('pastilla') && !est.pastillaTomada,           // solo si de verdad se la toma
       sonido: 'audio/pastilla.mp3', volumen: 0.8 },
