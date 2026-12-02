@@ -122,6 +122,9 @@ const Datos = {
      `inventario`: exige llevar ese objeto encima. */
   comandosTexto: [
     { verbos: ['bostezar', 'bosteza', 'bostezas'], texto: 'Te llevas la mano a la boca y bostezas. Esta situación, más que inquietarte, te da sueño.' },
+    { verbos: ['tocar', 'hacer sonar'], estancia: 'habitacion', objetos: ['guitarra'],
+  texto: 'Tocas la guitarra con mucha soltura. Si le dedicaras más tiempo, tocarías increiblemente bien.',
+  fuera: 'No ves ninguna campana por aquí.' },
 { verbos: ['reir', 'reirse', 'reirme', 'sonreir'], texto: 'Se te escapa una risa. No parece que hayas entendido todavía la gravedad de la situación.' },
 { verbos: ['usar', 'sacar'], inventario: 'satisfyer', objetos: ['satisfyer'],texto: 'Funciona como el primer día. Te corres poco después.',  fuera: 'No hay ningún satisfyer por aquí.' },
 
