@@ -44,6 +44,36 @@ const Personajes = (() => {
           respuestas: ['«Pues aprovecha y hazme caso, que el aburrimiento es el mejor sitio para empezar algo.»'] },
         { palabras: ['me gustas', 'me pones'],
           respuestas: ['«Eso sí que ser directo! pero... ¿lo dirías teniéndome delante?»'] },
+
+         { palabras: ['te follaba aquí mismo', 'aquí, ahora'],
+  respuestas: ['«Aquí mismo, sí. Y no te dejaba ni acabar la frase.»'] },
+
+{ palabras: ['te follaba despacio', 'mirándote'],
+  respuestas: ['«Despacio y mirándote a los ojos, hasta que me pidieras que acelerara.»'] },
+
+{ palabras: ['me follabas fuerte', 'sin piedad'],
+  respuestas: ['«Te agarraba de la cadera y te la metía hasta que se te olvidara tu nombre.»'] },
+
+{ palabras: ['te comería entera', 'poco a poco'],
+  respuestas: ['«Poco a poco, sí. Empezando por el cuello y sin saltarme nada.»'] },
+
+{ palabras: ['te chupaba los dedos'],
+  respuestas: ['«Los dedos, la muñeca, la palma... y luego los metía donde ya sabes.»'] },
+
+{ palabras: ['te pondría contra la pared'],
+  respuestas: ['«Contra la pared y con la mano tapándote la boca, para no despertar a nadie.»'] },
+
+{ palabras: ['te ataba a la cama'],
+  respuestas: ['«Las manos arriba y bien apretadas. Tú solo tendrías que aguantar.»'] },
+
+{ palabras: ['te azotaba'],
+  respuestas: ['«Fuerte, y luego te soplaba la marca para que ardiera más.»'] },
+
+{ palabras: ['me correría dentro'],
+  respuestas: ['«Dentro y sin avisar, para que lo sintieras resbalar después.»'] },
+
+{ palabras: ['te haría gemir'],
+  respuestas: ['«Hasta que te saliera ronco, y un poco más.»'] },
          /* --- Boca y polla --- */
         { palabras: ['te quiero comer los morros', 'quiero comerte los morros'],
           respuestas: ['«Adelante. Y no hace falta que pidas permiso, ya lo estás pidiendo con la boca.»'] },
