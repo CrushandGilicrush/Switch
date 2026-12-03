@@ -93,7 +93,7 @@ const Datos = {
   },
   imagenSala: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80",
   /* CORREGIDO: lifeNuevo y lifeLeido apuntaban a img/mi-foto-1.jpg y img/mi-foto-2.jpg, que no existen. */
-  imagenes: { movil: 'img/movil.svg', ordenador: 'img/pc.png', life: 'img/leido.png', lifeNuevo: 'img/mensaje.png', lifeLeido: 'img/leido.png', telegramDesconocido: 'img/obedece.png', telegram: 'img/codigo.png' },
+  imagenes: { movil: 'img/movil.svg', escribirBrazo: 'img/rotulador.png', ordenador: 'img/pc.png', life: 'img/leido.png', lifeNuevo: 'img/mensaje.png', lifeLeido: 'img/leido.png', telegramDesconocido: 'img/obedece.png', telegram: 'img/codigo.png' },
   intro: [
     ['narrativo', 'Despierta. Está amaneciendo. Habías planeado procrastinar todo el día, pero debes hacer cosas. Estaría bien comenzar con un café. Luego podrías echar un vistazo a fetlife, a ver qué se cuece por ahí. Puedes empezar escribiendo «levantarme» y, luego, «ir a la cocina». Si necesitas ayuda, solo tienes que pedirla escribiendo la palabra «ayuda». Tu día acaba de empezar.']
   ],
