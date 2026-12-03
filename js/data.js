@@ -54,7 +54,7 @@ const Datos = {
     videoCubito: 'Te sientas en la silla, de espalda a la calle, por si alguien estuviera mirando. Estás incómoda y deseas hacerlo rápido. Sacas un cubito de hielo del vaso, separas la pierna y apoyas una de ellas en la otra silla. Empujas Poco a poco va entrando hasta que finalmente queda atrapado dentro de ti. Duele. Coges el otro cubito y repites el proceso, esta vez mucho más rápido. Notas una presión muy fuerte en la parte baja de tu cuerpo. Molesta, te levantas y detienes la grabación.',
     sinVideo: 'No tienes ningún vídeo que enviar.',
     pedirVerduras: '«Prueba 3. Dime qué verduras tienes en la nevera.»',
-    pedirCalabacin: '«Un calabacín. Qué interesante. Grábate un vídeo mordiéndolo y mándamelo.»',
+    pedirCalabacin: '«Un calabacín. Qué interesante. Graba un video metiéndotelo entero y mándamelo.»',
     sinCalabacin: 'No tienes ningún calabacín a mano.',
     calabacinSinGrabar: 'Te metes el calabacín. Es enorme y duele, pero nadie lo ha visto.',
     videoCalabacin: 'Te introduces con esfuerzo el calabacín delante de la cámara. Detienes la grabación.',
