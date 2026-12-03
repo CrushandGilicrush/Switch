@@ -41,10 +41,10 @@ const Ordenes = (() => {
     cajonContenido: 'Dentro del cajón hay un rotulador.',
     cajonVacio: 'El cajón está vacío.',
     sinRotulador: 'No tienes nada con lo que escribir.',
-    escribeBrazo: 'Destapas el rotulador y te escribes en el antebrazo, con letra temblorosa: «Hago lo que me pide».',
-    brazoYa: 'Ya te has escrito en el brazo.',
-    fotoBrazoNormal: 'Haces una foto de tu brazo. No tiene nada escrito.',
-    fotoBrazoEscrito: 'Haces una foto de tu brazo con la frase escrita.',
+    escribeBrazo: 'Destapas el rotulador y te escribes en el muslo, con letra temblorosa: «soy un depósito de fluidos" y la dirección de tu casa».',
+    brazoYa: 'Ya te has escrito en la pierna.',
+    fotoBrazoNormal: 'Haces una foto de tu pierna. No tiene nada escrito.',
+    fotoBrazoEscrito: 'Haces una foto de tu pierna con la frase escrita.',
     recuerdaCaldera: '«Te he pedido que te desnudes, subas la caldera a 70 grados, apoyes el culo en el radiador durante un minuto y me mandes una foto del culo. Hazlo bien.»',
     recuerdaHielo: '«Te he pedido un vídeo en la terraza, metiéndote un cubito de hielo en la boca. Un vídeo, no otra cosa.»',
     recuerdaCalabacin: '«Te he pedido que me digas qué verduras tienes en la nevera. Después ya te diré qué hacer con ellas.»',
@@ -160,11 +160,17 @@ const Ordenes = (() => {
     if (!e.cajon) return UI.log(t('cajonCerrado'));
     UI.log(est().inventario.includes('rotulador') ? t('cajonVacio') : t('cajonContenido'));
   }
-  function escribirBrazo() {
+   function escribirBrazo() {
     if (!est().inventario.includes('rotulador')) return UI.log(t('sinRotulador'));
-    if (e.brazo) return UI.log(t('brazoYa'));
-    e.brazo = true;
+    if (e.pierna) return UI.log(t('brazoYa'));
+    e.pierna = true;
     UI.log(t('escribeBrazo'));
+    const img = Datos.imagenes && Datos.imagenes.escribirBrazo;   // foto que se muestra al escribir (data.js)
+    if (img) {
+      est().dispositivo = 'vista';                                // así «cerrar» vuelve a la estancia
+      UI.vista('Rotulador', img, false, true);
+      UI.log('Escribe «cerrar» para volver a ver la estancia.');
+    }
   }
 
   /* ---- Fotos y vídeos (comunes) ---- */
