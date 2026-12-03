@@ -298,7 +298,7 @@ const Musica = (() => {
       return true;
     }
 
-    if (['poner', 'encender', 'reproducir', 'escuchar', 'activar', 'pulsar', 'dar', 'tocar', 'usar'].includes(verbo)) {
+    if (['poner', 'encender', 'reproducir', 'abrir', 'escuchar', 'activar', 'pulsar', 'dar', 'tocar', 'usar'].includes(verbo)) {
       if (!enSalon) {
         UI.log(textos.lejos);
         return true;
