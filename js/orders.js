@@ -5,7 +5,7 @@ const Ordenes = (() => {
   let indice = -1;
   const e = {
     temperatura: 48, bloqueada: false, manoRoja: false, congelador: false, grabando: false,
-    fase3: null, neveraVista: false, cajon: false, brazo: false, fotos: [], videos: []
+    fase3: null, neveraVista: false, cajon: false, pierna: false, fotos: [], videos: []
   };
   const DEF = {
     pedirCaldera: '«Empecemos con algo sencillo. Desnúdate. Sube la caldera a 70 grados. Cuando esté caliente, apoya la mano en el radiador durante un minuto. Después, hazte una foto de la mano y mándamela.»',
@@ -71,6 +71,15 @@ const Ordenes = (() => {
     defs[secuencia[indice]].pide();
   }
   function superar() { est().contador++; UI.contador(est().contador); siguiente(); }
+
+  /* Atajo de pruebas (lo usa extras.js): deja la partida al empezar la prueba n (1 a 4). */
+  function saltarA(n) {
+    if (n < 1 || n > secuencia.length) return;
+    indice = n - 2;                       // siguiente() sube el índice y lanza la orden de la prueba n
+    est().contador = n - 1;               // pruebas ya superadas
+    UI.contador(est().contador);
+    siguiente();
+  }
 
   /* ---- Prueba 1: caldera (cocina) → radiador (salón) → foto de la mano → enviar por Telegram ---- */
   function examinarCaldera() {
@@ -180,9 +189,9 @@ const Ordenes = (() => {
   e.fotos.push(e.manoRoja ? 'culo rojo' : 'culo');
   return UI.log(t(e.manoRoja ? 'fotoManoRoja' : 'fotoManoNormal'));
 }
-    if (/brazo/.test(objeto)) {
-      e.fotos.push(e.brazo ? 'brazo escrito' : 'brazo');
-      return UI.log(t(e.brazo ? 'fotoBrazoEscrito' : 'fotoBrazoNormal'));
+    if (/brazo|pierna|muslo/.test(objeto)) {
+      e.fotos.push(e.pierna ? 'pierna escrita' : 'pierna');
+      return UI.log(t(e.pierna ? 'fotoBrazoEscrito' : 'fotoBrazoNormal'));
     }
     UI.log('No es el momento de hacer una foto de eso');
   }
@@ -210,7 +219,7 @@ const Ordenes = (() => {
       UI.dialogo('«Muy bien. Veo que sabes obedecer.»');
       return superar();
     }
-    if (activa() === 'rotulador' && ultima === 'brazo escrito') {
+    if (activa() === 'rotulador' && ultima === 'pierna escrita') {
       e.fotos.pop();
       UI.dialogo('«¿Ya intuyes lo que te espera ahora, verdad? Dentro de 45 minutos, dejarás la puerta de tu casa abierta y esperarás desnuda a que yo llegue, de rodillas frente a la cama y con los ojos vendados»');
       return superar();
@@ -236,7 +245,7 @@ const Ordenes = (() => {
   }
 
   return {
-    siguiente, cumple,    radiadorCaliente: () => e.bloqueada, examinarCaldera, subirTemperatura, ajustar, apoyarMano,
+    siguiente, saltarA, cumple,    radiadorCaliente: () => e.bloqueada, examinarCaldera, subirTemperatura, ajustar, apoyarMano,
     abrirCongelador, grabarVideo, pararVideo, cortarVideo, cubitoBoca,
     examinarNevera, responder, morderCalabacin,
     abrirCajon, examinarCajon, escribirBrazo,

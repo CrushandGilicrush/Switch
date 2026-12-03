@@ -13,8 +13,29 @@ const Extras = (() => {
         est.dispositivo = 'movil'; est.app = 'telegram';      // móvil encendido con Telegram abierto
         UI.vista('Móvil · Telegram', Datos.imagenes.telegram);
       }
-    }
+    },
+    /* Atajos para saltar a cada prueba: dejan Telegram abierto, la conversación iniciada y la orden de esa prueba ya enviada.
+       T1111 → prueba 1 · T2222 → prueba 2 · T3333 → prueba 3 · T4444 → prueba 4 (esta última te da también la llave del cajón).
+       BÓRRALOS antes de publicar el juego. */
+    T1111: { texto: 'Atajo activado: empieza la prueba 1.', accion: est => irAPrueba(est, 1) },
+    T2222: { texto: 'Atajo activado: empieza la prueba 2.', accion: est => irAPrueba(est, 2) },
+    T3333: { texto: 'Atajo activado: empieza la prueba 3.', accion: est => irAPrueba(est, 3) },
+    T4444: { texto: 'Atajo activado: empieza la prueba 4.', accion: est => irAPrueba(est, 4) }
   };
+
+  function irAPrueba(est, n) {
+    est.cafeHecho = true; est.cafeTomado = true;
+    est.mensajeLeido = true; est.cuadroVisto = true;
+    est.desbloqueado = true; est.esperandoCodigo = false;
+    est.contactado = true;                                  // la conversación con el desconocido ya está iniciada
+    est.dispositivo = 'movil'; est.app = 'telegram';
+    if (n === 4 && !est.inventario.includes('llave')) {     // la prueba 4 necesita la llave del cajón
+      est.inventario.push('llave');
+      UI.inventario(est.inventario);
+    }
+    UI.vista('Móvil · Telegram', Datos.imagenes.telegramDesconocido || Datos.imagenes.telegram);
+    Ordenes.saltarA(n);
+  }
 
   /* ===== TEXTOS ===== (si existe la misma clave en Datos.textos, manda la de data.js) */
   const textos = {

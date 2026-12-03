@@ -68,7 +68,7 @@ const Datos = {
     escribeBrazo: 'Destapas el rotulador y te escribes en el muslo, con letra temblorosa: «soy un depósito de fluidos. Calle...».',
     brazoYa: 'Ya te has escrito suficiente.',
     fotoBrazoNormal: 'Haces una foto del muslo. No tiene nada escrito.',
-    fotoBrazoEscrito: 'Haces una foto deñmuslo con la frase escrita.',
+    fotoBrazoEscrito: 'Haces una foto del muslo con la frase escrita.',
     recuerdaCaldera: '«Te he pedido que te desnudes, subas la caldera a 70 grados, apoyes el culo en el radiador durante un minuto y me mandes una foto del culo. Hazlo bien.»',
     recuerdaHielo: '«Te he pedido un vídeo en la terraza, metiéndote un cubito de hielo por el culo. Un vídeo, no otra cosa.»',
     recuerdaCalabacin: '«Te he pedido que me digas qué verduras tienes en la nevera. Después ya te diré qué hacer con ellas.»',

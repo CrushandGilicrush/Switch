@@ -315,7 +315,7 @@ const Juego = (() => {
     if (verbo === 'coger' || verbo === 'coge') return coger(sinArticulo(arg));
     if (verbo === 'leer' || verbo === 'lee') return leer(sinArticulo(arg));
     if (verbo === 'abrir' || verbo === 'encender') return abrir(arg, verbo);
-    if (['escribir', 'escribirme', 'pintar', 'anotar'].includes(verbo) && /pierna/.test(arg)) return Ordenes.escribirBrazo();
+    if (['escribir', 'escribirme', 'pintar', 'anotar'].includes(verbo) && /brazo|pierna|muslo/.test(arg)) return Ordenes.escribirBrazo();
     if (['escribir', 'decir', 'responder', 'contestar', 'preguntar', 'hablar'].includes(verbo)) {
       if (estado.app !== 'telegram' && comandoTexto(verbo, arg, true)) return;
       return Personajes.manejar(arg) || Ordenes.responder(cmd) || escribir(arg);
