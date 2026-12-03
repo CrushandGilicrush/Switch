@@ -45,35 +45,47 @@ const Personajes = (() => {
         { palabras: ['me gustas', 'me pones'],
           respuestas: ['«Eso sí que ser directo! pero... ¿lo dirías teniéndome delante?»'] },
 
-         { palabras: ['te follaba aquí mismo', 'aquí, ahora'],
-  respuestas: ['«Aquí mismo, sí. Y no te dejaba ni acabar la frase.»'] },
+         { palabras: ['te follaba aquí mismo'],
+  respuestas: ['«Aquí mismo. Y me da igual quién abra esa puerta.»'] },
 
-{ palabras: ['te follaba despacio', 'mirándote'],
-  respuestas: ['«Despacio y mirándote a los ojos, hasta que me pidieras que acelerara.»'] },
+{ palabras: ['te follaba', 'mirándome'],
+  respuestas: ['«Despacio, hasta que me tiemblen las piernas.»'] },
 
 { palabras: ['me follabas fuerte', 'sin piedad'],
-  respuestas: ['«Te agarraba de la cadera y te la metía hasta que se te olvidara tu nombre.»'] },
+  respuestas: ['«Sin piedad. Y no me sueltes la cadera.»'] },
 
 { palabras: ['te comería entera', 'poco a poco'],
-  respuestas: ['«Poco a poco, sí. Empezando por el cuello y sin saltarme nada.»'] },
+  respuestas: ['«Poco a poco. Y luego me lo bebes todo, sin prisa.»'] },
 
 { palabras: ['te chupaba los dedos'],
-  respuestas: ['«Los dedos, la muñeca, la palma... y luego los metía donde ya sabes.»'] },
+  respuestas: ['«Los dedos, sí. Y después la muñeca. Y después lo demás.»'] },
+
+{ palabras: ['te chupaba hasta el final'],
+  respuestas: ['«No pares aunque te lo pida. Sobre todo si te lo pido.»'] },
 
 { palabras: ['te pondría contra la pared'],
-  respuestas: ['«Contra la pared y con la mano tapándote la boca, para no despertar a nadie.»'] },
+  respuestas: ['«Pégame a la pared y no me dejes respirar.»'] },
 
 { palabras: ['te ataba a la cama'],
-  respuestas: ['«Las manos arriba y bien apretadas. Tú solo tendrías que aguantar.»'] },
+  respuestas: ['«Átame. Y después úsame sin preguntarme nada.»'] },
 
 { palabras: ['te azotaba'],
-  respuestas: ['«Fuerte, y luego te soplaba la marca para que ardiera más.»'] },
+  respuestas: ['«Más fuerte. Quiero notarlo cuando me siente mañana.»'] },
 
 { palabras: ['me correría dentro'],
-  respuestas: ['«Dentro y sin avisar, para que lo sintieras resbalar después.»'] },
+  respuestas: ['«Dentro. Y quédate ahí hasta que se me pase el temblor.»'] },
 
 { palabras: ['te haría gemir'],
-  respuestas: ['«Hasta que te saliera ronco, y un poco más.»'] },
+  respuestas: ['«Hazme gemir hasta que se me rompa la voz.»'] },
+
+{ palabras: ['te follaba hasta que suplicaras'],
+  respuestas: ['«Voy a suplicarte. Pero no te voy a pedir que pares.»'] },
+
+{ palabras: ['te daba por detrás'],
+  respuestas: ['«Por detrás. Y agárrame del pelo.»'] },
+
+{ palabras: ['me corría en la boca'],
+  respuestas: ['«Trágala toda. Sin apartarte.»'] }
          /* --- Boca y polla --- */
         { palabras: ['te quiero comer los morros', 'quiero comerte los morros'],
           respuestas: ['«Adelante. Y no hace falta que pidas permiso, ya lo estás pidiendo con la boca.»'] },
