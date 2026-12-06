@@ -61,7 +61,7 @@ const Hipnosis = (() => {
   ];
 
   /* Final alternativo (hipnosis conseguida). */
-  const finalHipnosis = `Te tiemblan las manos, pero no vas a desperdiciar ni un segundo. Dejas el metrónomo sobre la mesa y lo pones en marcha: tic, tac, tic, tac. El péndulo cuelga de su brazo y empieza a oscilar al compás. El cristal atrapa la luz de la lámpara y la reparte por la pared en destellos lentos.
+  const finalHipnosis = `Te tiemblan las manos, pero no vas a desperdiciar ni un segundo. Dejas el metrónomo sobre la mesa y lo pones en marcha: tic, tac, tic, tac. El péndulo cuelga de tu brazo y empieza a oscilar al compás. El cristal atrapa la luz de la lámpara y la reparte por la pared en destellos lentos.
 
 —Mira el cristal —dices, y tu voz suena más firme de lo que esperabas—. Solo el cristal. Escucha el compás.
 
@@ -69,7 +69,7 @@ const Hipnosis = (() => {
 
 —Respira hondo. Cada vez que el péndulo cruza el centro, te sientes más pesado. Más tranquilo. Más dispuesto a escucharme.
 
-Cuando sus párpados caen, comprendes que ha funcionado. Esta vez, el que obedece no eres tú.
+Cuando sus párpados caen, comprendes que ha funcionado. Esta vez, la que obedece no eres tú.
 
 Con calma, sin dejar de marcar el compás, le ordenas que se siente. Que desbloquee su móvil y te lo entregue. Que cuente, en voz alta y despacio, quién es, cuántas fotos tiene y a cuántas personas ha amenazado antes que a ti. Lo grabas todo. Habla sin resistencia, como quien recita una lección aprendida.
 
@@ -79,7 +79,7 @@ Podrías llamar a la policía. Lo tienes todo: el móvil abierto, la grabación,
 
 Y tú ya no quieres devolverlo.
 
-Abres su conversación, escribes tres palabras y las envías: «Preparad el sótano». Después dejas el móvil boca abajo en la mesa, coges el metrónomo y me lo llevo con el compás vivo, para que no se le pase.
+Abres su conversación, escribes tres palabras y las envías: «Preparad el sótano». Después dejas el móvil boca abajo en la mesa, coges el metrónomo y te lo llevas con el compás vivo, para que no se le pase.
 
 —De pie. Desnúdate. Todo, doblado en el sofá.
 
@@ -87,7 +87,7 @@ Se levanta y obedece, torpe, con la mirada fija en el péndulo. La ropa se le am
 
 —Sígueme. Y no hables.
 
-La puerta del sótano está al fondo del pasillo. Bajas primero, de cara a él, y él baja detrás con las manos delante, como un ciego. El aire se vuelve más frío con cada escalón. Al pie de la escalera, la luz es dura y amarilla, y los dos ya están de rodillas, uno a cada lado del pasillo, esperando.
+Te dirijes al armario y abres la puerta. Bajas primero, de cara a él, y él baja detrás con las manos delante, como un ciego. El aire se vuelve más frío con cada escalón. Al pie de la escalera, la luz es dura y amarilla, y los dos ya están de rodillas, uno a cada lado del pasillo, esperando.
 
 Uno lleva el collar puesto desde hace semanas. A la otra se le notan las marcas de las muñecas. Ninguno de los dos levanta la vista cuando pasas; solo cuando chascas los dedos, y entonces sí, y en ese momento él entiende que hay sitio para uno más y que el sitio es el suelo.
 
@@ -113,33 +113,33 @@ Le enseño a pedirlo: un sonido corto, gutural, que al principio le da vergüenz
 
 —Bien. Otra cosa. Aquí no hablas. Como mucho, ladras. Y cuando chasquee los dedos, te caes a cuatro patas y no se te levanta hasta que te lo diga. Escúchame bien: a cuatro patas, cada vez, aunque estés dormido, aunque estés lejos. Y cuando te despierte, no vas a acordarte de nada de esto. Te vas a encontrar en el suelo, con el collar, y vas a saber que es donde tienes que estar.
 
-Le repito el disparador hasta que se le queda. Chasqueo cerca de la oreja y él se hunde, y la segunda vez ni siquiera espera el chasquido: ya está en el suelo antes.
+Le repites el disparador hasta que se le queda. Chasqueas cerca de la oreja y él se hunde, y la segunda vez ni siquiera espera el chasquido: ya está en el suelo antes.
 
 —Ahora te vas a ganar el sitio.
 
-Chasqueo otra vez, por puro gusto de verlo caer, y hago una seña al del collar.
+Chasqueas otra vez, por puro gusto de verlo caer, y haces una seña al del collar.
 
-Lo primero es sencillo y sucio: lo pongo delante de él, boca abajo, y le ordeno que lo limpie. Le enseño con la mano dónde, y él lame con una aplicación ridícula, la lengua ancha, sin apartarse, subiendo y bajando por donde le indico. Se le cae la saliva al suelo y no se la deja limpiar con la mano. El otro gime y él ladra contra su piel, y el sonido vibra en los dos.
+Lo primero es sencillo y sucio: lo pones delante de él, boca abajo, y le ordenas que lo limpie. Le enseñas con la mano dónde, y él lame con una aplicación ridícula, la lengua ancha, sin apartarse, subiendo y bajando por donde le indicas. Se le cae la saliva al suelo y no se la dejas limpiar con la mano. El otro gime y él ladra contra su piel, y el sonido vibra en los dos.
 
-A la otra la coloco detrás con el arnés puesto. Le digo al tres que se abra, que se prepare, y que no deje de mirar el metrónomo mientras se lo hacen. La primera embestida lo parte en dos y él no grita: ladra, porque se acuerda de que es lo único que tiene permitido. Le pongo la mano en la nuca y se la aprieto contra el suelo para que la espalda no se le levante.
+A la otra la colocas detrás con el arnés puesto. Le dices al tres que se abra, que se prepare, y que no deje de mirar el metrónomo mientras se lo hacen. La primera embestida lo parte en dos y él no grita: ladra, porque se acuerda de que es lo único que tiene permitido. Le pones la mano en la nuca y se la aprietas contra el suelo para que la espalda no se le levante.
 
-—Más hondo —digo, y no sé si a ella o a él.
+—Más hondo —dices.
 
-Después lo giro, lo pongo boca arriba, y me siento a horcajadas sobre su pecho para que me trabaje con la boca mientras la otra le sigue dando. Así lo tengo un buen rato: con la lengua fuera, ahogándose, con los ojos llenos de agua y el compás del metrónomo marcándole el ritmo que no puede seguir.
+Después lo giras, lo pones boca arriba, y te sientas a horcajadas sobre su pecho para que te trabaje con la boca mientras la otra le sigue dando. Así lo tienes un buen rato: con la lengua fuera, ahogándose, con los ojos llenos de agua y el compás del metrónomo marcándole el ritmo que no puede seguir.
 
-Le doy la vuelta otra vez. Le pongo el cuenco en el suelo, lo lleno, y le ordeno beber sin manos. Bebe con la cara hundida, resoplando, y se le moja el hocico entero.
+Le das la vuelta otra vez. Le pones el cuenco en el suelo, lo llenas, y pides a número uno y a número dos que lo llenen también,y le ordenas beber sin manos. Bebe con la cara hundida, resoplando, y se le moja el hocico entero.
 
-—Ya está. Al pie.
+—Ya está. De pie.
 
-Lo llevo a la esquina de la colcha, donde está el sitio de los perros, y él se tumba sin que se lo tenga que repetir. Le pongo la correa corta al anillo del collar, la fijo al hierro de la pared y le doy un último chasquido para que se quede quieto.
+Lo llevas a la esquina de la colcha, donde está el sitio de los perros, y él se tumba sin que se lo tenga que repetir. Le pones la correa corta al anillo del collar, la fijas al hierro de la pared y le das un último chasquido para que se quede quieto.
 
 —Ahora, para terminar, me dices quién eres. Nombre y dirección. Y entre una cosa y otra, ladras.
 
-Y lo hace. Dice su nombre, ladra, dice su calle, ladra, dice su número, su piso, su puerta. Se le entiende mal y da igual: yo ya me la sé, y él la repite igualmente, y la dirección de un hombre que llevaba meses sin dar la cara se queda sonando en el sótano entre ladridos, como una contraseña.
+Y lo hace. Dice su nombre, ladra, dice su calle, ladra, dice su número, su piso, su puerta.
 
-Subo la escalera. El metrónomo se queda allí abajo, con el tic-tac, marcando el compás para los tres.
+Subes la escalera. El metrónomo se queda allí abajo, con el tic-tac, marcando el compás para los tres.
 
-En el salón recojo su ropa doblada, apago la lámpara y me quedo un momento de pie en la oscuridad, con su móvil en la mano y el móvil de un hombre que ya no manda en él.
+En el salón recojes su ropa doblada, apagas la lámpara y te quedas un momento de pie en la oscuridad, con su móvil en la mano y el móvil de un hombre que ya no manda en él.
 
 La extorsión se alimenta del silencio y del miedo. Tú has recuperado las dos cosas: la voz y el control. Y has comprobado algo más importante: nunca estuviste obligada a obedecer.
 
