@@ -212,6 +212,8 @@ const Datos = {
   texto: 'Te pones a cocinar y en un momento la cocina huele de maravilla, aunque los fideos imperativos no son la gran cosa',
   imagen: 'img/comida.png',
   titulo: 'Comida' },
+    
+  
     // MEAR SIN OBJETO
 {
   verbos: ['mear', 'orinar', 'hacer pis', 'hacer pipi', 'echar una meada', 'miccionar'],
@@ -250,7 +252,7 @@ const Datos = {
   estancia: 'bano',
   objetos: ['suelo'],
   texto: 'Sin preocuparte demasiado por las consecuencias, decides mear directamente en el suelo del baño. Alguien debería obligarte a limpiarlo con la lengua, cerda.',
-  fuera: 'No hay ningún suelo por aquí.'
+  fuera: 'Puestos a mear en el suelo, hazlo al menos en el suelo del baño.'
 },
 
 // CAGAR EN OBJETOS CONCRETOS
@@ -275,7 +277,7 @@ const Datos = {
   estancia: 'bano',
   objetos: ['suelo'],
   texto: 'Te agachas y haces tus necesidades directamente en el suelo del baño. La escena es bastante desagradable.',
-  fuera: 'No hay ningún suelo por aquí.'
+  fuera: 'Aquí no. Ve al baño, anda.'
 },
     // Mazmorra hasta la linea 571
 
