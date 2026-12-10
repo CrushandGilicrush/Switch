@@ -96,13 +96,24 @@ const Juego = (() => {
   }
 
   /* ---------- Café ---------- */
+
   function hacerCafe() {
+  if (estado.estancia !== 'cocina') return UI.log(T('cafeLejos'));
+  if (estado.cafeTomado) return UI.log(T('cafeYaBebido'));
+  if (estado.cafeHecho) return UI.log(T('cafeRepetido'));
+  estado.cafeHecho = true;
+  UI.log(T('cafeHecho'));
+  estado.dispositivo = 'vista';                    // ← nuevo: permite «cerrar»
+  UI.vista('Café', 'img/cafe.gif', false, true); // ← nuevo (o 'img/cafe.gif')
+  UI.log('Escribe «cerrar» para volver a ver la estancia.'); // ← nuevo
+}
+/*  function hacerCafe() {
     if (estado.estancia !== 'cocina') return UI.log(T('cafeLejos'));
     if (estado.cafeTomado) return UI.log(T('cafeYaBebido'));
     if (estado.cafeHecho) return UI.log(T('cafeRepetido'));
     estado.cafeHecho = true;
     UI.log(T('cafeHecho'));
-  }
+  }*/
   function beberCafe() {
     if (estado.cafeTomado) return UI.log(T('cafeYaBebido'));
     if (!estado.cafeHecho) return UI.log(T('cafeNoHay'));
