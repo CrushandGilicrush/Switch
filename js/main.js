@@ -36,18 +36,45 @@ const Juego = (() => {
     mostrarSala();
   }
 
+  /* ---------- Examinar la estancia entera: «mirar», «examinar habitación», «mirar alrededor»... ---------- */
+  function describirSala() {
+    const s = Datos.estancias[estado.estancia];
+    UI.log(`Te encuentras en <b>${s.nombre}</b>. ${s.desc}`);
+    if (estado.estancia === 'habitacion' && estado.pasadizo) UI.log(T('armarioAbierto'));
+  }
+  const SALA_GENERICA = ['estancia', 'sala', 'cuarto', 'lugar', 'entorno', 'alrededor', 'mi alrededor', 'a mi alrededor', 'todo', 'por aqui', 'aqui'];
+  const NOMBRES_SALA = {                       // palabras con las que el jugador puede nombrar cada estancia
+    salon: ['salon', 'sala de estar'], habitacion: ['habitacion', 'dormitorio'], despacho: ['despacho', 'oficina'],
+    cocina: ['cocina'], bano: ['bano', 'aseo'], terraza: ['terraza'], mazmorra: ['mazmorra']
+  };
+  /* Devuelve 'aqui' si se refiere a la estancia actual, el id de otra estancia si nombra otra, o null si habla de un objeto. */
+  function salaMencionada(nombre) {
+    if (!nombre) return 'aqui';
+    const n = nombre.replace(/^(toda |todo )?(la |el )?/, '') || nombre;
+    if (SALA_GENERICA.includes(n)) return 'aqui';
+    for (const id in NOMBRES_SALA) {
+      if (!NOMBRES_SALA[id].includes(n)) continue;
+      if (id === estado.estancia) return (Datos.objetos[id] && n in Datos.objetos[id]) ? null : 'aqui';   // «cocina» en la cocina = los fogones
+      return Datos.estancias[id] ? id : null;
+    }
+    return null;
+  }
+
   function examinar(arg) {
     const nombre = sinArticulo(arg);
-    if (!nombre) return UI.log('¿Qué quieres examinar?');
+    const sala = salaMencionada(nombre);
+    if (sala === 'aqui') return describirSala();
+    if (sala) return UI.log(`Desde aquí no puedes ver ${Datos.estancias[sala].nombre}.`);
     /* Objetos de la estancia + los que llevas encima (p. ej. el libro). */
     const propios = {};
     estado.inventario.forEach(i => { for (const e in Datos.objetos) if (Datos.objetos[e][i] !== undefined) propios[i] = Datos.objetos[e][i]; });
     const objetos = Object.assign({}, propios, Datos.objetos[estado.estancia]);
     /* Busca el objeto como palabra completa dentro de la frase: «mueble antiguo» → «mueble». */
     const frase = ' ' + nombre + ' ';
-    const hallado = [...Object.keys(objetos), ...Object.keys(Datos.alias)]
+    const alias = Object.assign({}, Datos.alias, (Datos.aliasEstancia || {})[estado.estancia]);   // alias globales + los propios de esta estancia
+    const hallado = [...Object.keys(objetos), ...Object.keys(alias)]
       .filter(k => frase.includes(' ' + k + ' ')).sort((a, b) => b.length - a.length)[0];
-    const clave = Datos.alias[hallado] || hallado;
+    const clave = alias[hallado] || hallado;
     const desc = objetos[clave];
     if (desc === undefined) return UI.log('No ves nada parecido por aquí.');
     if (clave === 'cuadro') estado.cuadroVisto = true;
