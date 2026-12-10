@@ -124,7 +124,7 @@
   /* ===== Correcciones: descripciones antiguas que contradecían la de la estancia ===== */
   const correcciones = {
     salon: { sofa: 'Un sofá de tapizado claro, mullido y sin arrugas. Los cojines están alineados y un plaid doblado reposa en el brazo.' },
-    despacho: { escritorio: 'La mesa de trabajo está despejada: el secante, perfectamente cuadrado, y el ordenador. Nada se ha dejado a medias.' },
+    despacho: { escritorio: 'La mesa de trabajo está despejada: el secante, perfectamente cuadrado, el ordenador, y un metrónomo de madera, herencia de tu abuela.' },
     terraza: { macetas: 'Las macetas se alinean contra el peto, con la tierra recién rascada y las hojas limpias. En una de ellas, las flores siguen cerradas.' }
   };
 
