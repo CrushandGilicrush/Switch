@@ -207,7 +207,11 @@ const Datos = {
   fuera: 'No estás en la terraza.'
 },
 
-
+{ verbos: ['preparar comida', 'hacer comida', 'cocinar'],
+  estancia: 'cocina',
+  texto: 'Te pones a cocinar y en un momento la cocina huele de maravilla, aunque los fideos imperativos no son la gran cosa',
+  imagen: 'img/comida.png',
+  titulo: 'Comida' },
     // MEAR SIN OBJETO
 {
   verbos: ['mear', 'orinar', 'hacer pis', 'hacer pipi', 'echar una meada', 'miccionar'],
