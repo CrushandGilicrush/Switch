@@ -477,7 +477,7 @@ La luz te da de lleno. Te ves el pelo revuelto, la barbilla brillante, los ojos 
 
 —No. Cuéntame lo que ves.
 
-Y tú lo dices, porque es peor callarse. Lo dices con la voz rota y él no te deja bajar la vista ni un segundo. Cuando terminas, te obliga a apoyar las dos manos en el cristal, muy abiertas, y te pega por detrás con la boca en la nuca. El espejo se va empañando en el sitio exacto donde respiras.
+Y tú lo dices, porque es peor callarse. Lo dices con la voz rota y él no te deja bajar la vista ni un segundo. Cuando terminas, te obliga a apoyar las dos manos en el cristal, muy abiertas, y te pega por detrás, con su boca en tu nuca. El espejo se va empañando en el sitio exacto donde respiras.
 
 Te abre las piernas con la rodilla. Se toma su tiempo, comprobando, y te humilla diciéndolo en voz alta: lo mojada que estás, lo poco que ha hecho falta. Te hace repetirlo.
 
