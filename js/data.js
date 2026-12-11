@@ -112,7 +112,7 @@ const Datos = {
 
     despacho: { ordenador: 'Un ordenador de sobremesa. Lo mismo que el móvil, pero con pantalla grande.', escritorio: 'Un escritorio muy bien ordenado.', 'juegos de mesa': 'Varias cajas de juegos de mesa, apiladas.', cuadro: 'Un panel lleno de rosas y espinas, con placas numeradas.' },
     cocina: { cocina: 'Una cocina limpia, sin nada al fuego.',  encimera: 'Una encimera de granito blanco, limpia y despejada.', pastilla: 'Se trata de una pastilla de color lila. Te la dio tu mejor amiga y aún no sabes qué efectos tiene, pero estás segura de que no servirá para quitar el dolor de cabeza', cafetera: 'Una cafetera express, comprada en el último black friday', nevera: 'Una nevera que funciona bien y es poco ruidosa', congelador: 'Un congelador pequeño, con la puerta cubierta de escarcha.', caldera: 'Caldera con panel digital' },
-    bano: { cisterna:'es la cisterna del inodoro', inodoro: 'te acercas a revisar el inodoro y detectas lo que parece una pequeña mancha. Al acercarte más compruebas que, escrito con rotulador, pone: Lapso meó aquí. Y te preguntas: ¿quién coño es Lapso? ¿Será algún ligue? poco impacto ha dejado si no me acuerdo de él. Tal vez lo tenga en telegram...', lavabo: 'Un lavabo con el grifo goteando.', espejo: 'un espejo limpio y reluciente', ducha: 'Una ducha con mampara.', mueble: 'Un pequeño mueble con toallas. ', toallas: 'junto a las toallas tienes el satisfyer y las compresas.', satisfyer: 'con lo que ha trabajado y aún funciona.' },
+    bano: { cisterna:'es la cisterna del inodoro', inodoro: 'te acercas a revisar el inodoro y detectas lo que parece una pequeña mancha. Al acercarte más compruebas que, escrito con rotulador, pone: Lapso meó aquí. Y te preguntas: ¿quién coño es Lapso? ¿Será algún ligue? poco impacto ha dejado si no me acuerdo de él. Tal vez lo tenga en telegram...', lavabo: 'Un lavabo con el grifo goteando.', espejo: 'un espejo limpio y reluciente', ducha: 'Una ducha con mampara.', mueble: 'Un pequeño mueble con toallas, compresas y, justo a estas, un  satisfyer', toallas: 'junto a las toallas tienes el satisfyer y las compresas.', satisfyer: 'con lo que ha trabajado y aún funciona.' },
     terraza: { macetas: 'Macetas con plantas.  Una abeja revolotea cerca de una flor.', calle: 'Se trata de una calle bastante transitada. La gente parece caminar sin preocupación alguna. Qué afortunados. Vas a la cocina y vuelves a la terraza con un huevo. Y si lo lanzas, ¿alterarás la fortuna de algún viandante? ', huevo: 'Un huevo con forma de... huevo', balcon: 'Se trata de una calle bastante transitada. La gente parece caminar sin preocupación alguna. Qué afortunados. Vas a la cocina y vuelves a la terraza con un huevo. Si lo lanzas, ¿alterarás la fortuna de algún viandante? ', tumbona: 'Una tumbona cómoda, al sol. Sobre ella tienes "el universo en una cáscara de nuez", libro que vas leyendo sólo porque puedes ir hablando con su autor por telegram y te va resolviendo dudas.' }
   },
    alias: { verduras: 'nevera', tele: 'television', tv: 'television', televisor: 'television', alimentos: 'nevera', comida: 'nevera', cajones: 'cajon', perversiones: 'libro', libreria: 'biblioteca', ajedrez: 'tablero', radiadores: 'radiador', juegos: 'juegos de mesa', maceta: 'macetas', pc: 'ordenador',
@@ -254,6 +254,14 @@ const Datos = {
   texto: 'Sin preocuparte demasiado por las consecuencias, decides mear directamente en el suelo del baño. Alguien debería obligarte a limpiarlo con la lengua, cerda.',
   fuera: 'Puestos a mear en el suelo, hazlo al menos en el suelo del baño.'
 },
+
+    {
+  verbos: ['usar ducha'],
+  estancia: 'bano',
+  texto: 'Se te ocurren varias formas de usar la ducha, y la higiene es la última que te interesa',
+  fuera: 'Debes ir al baño para usar la ducha.'
+},
+
 
 // CAGAR EN OBJETOS CONCRETOS
 {
