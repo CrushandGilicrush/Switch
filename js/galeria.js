@@ -29,7 +29,8 @@ const Galeria = (() => {
      SUSTITUYE estos ejemplos por tus fotos reales. */
   const fotos = [
     { imagen: 'img/galeria/a.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/b.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+     { imagen: 'img/galeria/g.jpeg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+       { imagen: 'img/galeria/h.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
        { imagen: 'img/galeria/c.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
        { imagen: 'img/galeria/d.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
        { imagen: 'img/galeria/e.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
