@@ -28,14 +28,14 @@ const Galeria = (() => {
        alVer:   (opcional) algo que ocurre al verla; recibe el estado. Ej.: est => { est.vioFoto1 = true; }
      SUSTITUYE estos ejemplos por tus fotos reales. */
   const fotos = [
-    { imagen: 'img/galeria/a.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-     { imagen: 'img/galeria/g.jpeg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/h.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/c.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/d.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/e.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-       { imagen: 'img/galeria/f.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
-      { imagen: 'img/galeria/g.jpeg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' }
+           { imagen: 'img/galeria/a.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/h.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/c.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/f.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/d.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/g.jpeg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/e.jpg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' },
+            { imagen: 'img/galeria/g.jpeg', titulo: 'Foto 1', desc: 'Descripción de la primera foto.' }
      
   //  { imagen: 'img/galeria/foto2.png', titulo: 'Foto 2', desc: 'Descripción de la segunda foto.', en: ['movil'] },
     //{ imagen: 'img/galeria/foto3.png', titulo: 'Foto 3', desc: 'Descripción de la tercera foto.', si: est => est.mensajeLeido }
