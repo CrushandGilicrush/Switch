@@ -14,7 +14,7 @@ const Datos = {
     cafeNoHay: 'No te has preparado ningún café todavía.',
     cafeBebido: 'Te bebes el café a sorbos, poco a poco, saboreándolo. Puede ser un buen momento para entrar en Fetlife.',
     cafeYaBebido: 'Ya te has tomado el café.',
-    enciende: 'Enciendes {dispositivo}. Ves dos accesos directos en la pantalla de inicio: «Fetlife» y «Telegram».',
+    enciende: 'Enciendes {dispositivo}. Ves dos accesos directos en la pantalla de inicio: «Fetlife», «Telegram» y un álbum de fotos.',
     sinDispositivo: 'Primero tienes que encender el móvil o el ordenador.',
     lifeNuevo: 'Entras a fetlife. Lees el primer metaestatus de la mañana, escrito por un amigo tuyo llamado "Brabucón": Si a mí lo del juego me parece guay, oye, pero esa tendencia a confundir lo ecléctico con lo de no saber muy bien por dónde tirar... XD Se mezclan muchas cosas, confiando quizá en que la acumulación de ocurrencias termine dando cierta sensación de profundidad. Lo de mantener un hilo argumental coherente ya parece algo bastante secundario. Y lo de salir hasta en la sopa del juego, ya roza algún tipo trauma. Zapatero a tus zapatos...". No sientes mayor curiosidad por saber de dónde viene, así que te fijas en el circulito rojo que te notifica que tienes un mensaje sin leer.',
     lifeVacio: 'Entras en Fetlife. No tienes mensajes nuevos.',
